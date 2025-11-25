@@ -55,7 +55,7 @@ app.post("/auth/login", async (req, res) => {
 
   try {
     
-    await client.connect(); 
+    // await client.connect(); 
 
     
     const db = client.db("course-management-db");
@@ -171,8 +171,8 @@ app.get("/add-random-price", async (req, res) => {
 
     
     // Send a ping to confirm a successful connection
-    await client.db("admin").command({ ping: 1 });
-    console.log("Pinged your deployment. You successfully connected to MongoDB!");
+    // await client.db("admin").command({ ping: 1 });
+    // console.log("Pinged your deployment. You successfully connected to MongoDB!");
 
   } finally {
     // Ensures that the client will close when you finish/error
